@@ -1,41 +1,13 @@
-# Yohanes Gerardus Haga Zai
+# Tugas rutin 1: Setup Environment & Aplikasi Hello World Flutter
 
-# NIM : 4243250001
+## A. Identitas
 
-# PSIK 24C
+* **Nama:** Yohanes Gerardus Haga Zai
+* **NIM:** 4243250001
+* **Kelas:** PSIK 24C
+* **Mata Kuliah:** Pemrograman Mobile
 
-## A. Identitas(pubspec.yaml)
-
-```
-name: hello_unimed
-description: "A new Flutter project."
-
-publish_to: 'none'
-
-version: 1.0.0+1
-
-environment:
-  sdk: ^3.13.7
-
-dependencies:
-  flutter:
-    sdk: flutter
-
-  cupertino_icons: ^1.0.8
-
-dev_dependencies:
-  flutter_test:
-    sdk: flutter
-
-  flutter_lints: ^6.0.0
-
-flutter:
-  uses-material-design: true
-
-  assets:
-    - assets/images/
-
-```
+---
 
 ## B Keluaran `flutter --version`
 
@@ -46,14 +18,16 @@ Engine • hash dfd2e6cb7d319db05e3bf1503f3e2ac60f6288a2 (revision cf636b1dfb) (
 Tools • Dart 3.13.7 • DevTools 2.60.0
 ```
 
+
+---
 ## C Tangkapan layar `flutter doctor`
 
 ![alt text](image.png)
-
+---
 ## D Tangkapan layar aplikasi berjalan
 
 ![alt text](flutter_01.png)
-
+---
 ## E. Kendala yang dialami dan solusi
 
 1. **Kendala 1: Penyimpanan drive C terbatas**  
